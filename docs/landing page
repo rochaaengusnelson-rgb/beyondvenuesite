@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond Venue Distributors</title>
+<meta name="description" content="Beyond Venue Distributors simulcasts sold-out arena shows into movie theaters in the same touring city, live, on the same night.">
+<meta property="og:title" content="Beyond Venue Distributors">
+<meta property="og:description" content="Sold out at the arena. Not sold out at the cinema.">
+<meta name="theme-color" content="#0a0a09">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0a09;
+    --cream:#f2ede1;
+    --cream-dim:#9c968a;
+    --red:#c81c33;
+    --line:#242220;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html,body{min-height:100%;}
+
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--cream);
+    font-family:'Inter',sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .page{
+    max-width:760px;
+    width:100%;
+    padding:32px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .logo{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:20px;
+    letter-spacing:0.12em;
+    margin-bottom:48px;
+  }
+  .logo span{color:var(--red);}
+
+  h1{
+    font-family:'Bebas Neue',sans-serif;
+    font-weight:400;
+    font-size:clamp(36px, 6.4vw, 76px);
+    line-height:0.98;
+    letter-spacing:0.005em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--red);
+  }
+
+  .sub{
+    margin-top:28px;
+    max-width:520px;
+    font-size:16px;
+    line-height:1.6;
+    color:var(--cream-dim);
+  }
+
+  .actions{
+    margin-top:44px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+  }
+
+  .btn{
+    background:var(--red);
+    color:var(--cream);
+    padding:16px 34px;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:500;
+    display:inline-block;
+    border:none;
+  }
+
+  .btn-ghost{
+    background:transparent;
+    color:var(--cream-dim);
+    border:1px solid var(--line);
+    padding:15px 30px;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:500;
+    display:inline-block;
+    transition:color .2s,border-color .2s;
+  }
+  .btn-ghost:hover{color:var(--cream);border-color:var(--red);}
+
+  .foot{
+    margin-top:56px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--cream-dim);
+  }
+
+  a{text-decoration:none;}
+  :focus-visible{outline:2px solid var(--red); outline-offset:3px;}
+</style>
+</head>
+<body>
+
+  <div class="page">
+    <div class="logo">BEYOND VENUE <span>DISTRIBUTORS</span></div>
+
+    <h1>SOLD OUT AT THE ARENA.<br>NOT SOLD OUT AT THE <em>CINEMA.</em></h1>
+
+    <p class="sub">Beyond Venue Distributors simulcasts sold-out arena shows into movie theaters across the same touring city, live, on the same night, for the fans who couldn't get in. There is no rewatch window and no national release. It is simply the overflow, delivered to the biggest screen in town.</p>
+
+    <div class="actions">
+      <a class="btn-ghost" href="https://nelson-rocha-hjpf.pubhtml.com/bvddeck" title="Password protected" target="_blank" rel="noopener noreferrer">Partners Deck</a>
+      <a class="btn" href="mailto:partners@beyondvenue.site">Contact Us</a>
+    </div>
+
+    <div class="foot">LLC &nbsp;·&nbsp; Premium Live Music Theater Vertical</div>
+  </div>
+
+</body>
+</html>
